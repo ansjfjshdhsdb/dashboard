@@ -14,7 +14,7 @@
     robloxClientId: "1724610019184754844",
     robloxAuthUrl: "https://apis.roblox.com/oauth/v1/authorize",
     robloxRedirectUri: "",
-    siteUrl: "https://uarpeh.xyz",
+    siteUrl: "https://ansjfjshdhsdb.github.io/main/",
     timeZone: "Europe/Kyiv",
     loginMaxAgeDays: 7,
     // true: панель відкривається лише тим, чий акаунт є у фракціях; false: достатньо просто увійти
