@@ -3,8 +3,8 @@
   "use strict";
 
   const CONFIG = {
-    playersUrl: "https://uarpeh.xyz/players.js",
-    licensesUrl: "https://uarpeh.xyz/licenses.js",
+    playersUrl: "https://ansjfjshdhsdb.github.io/main/players.js",
+    licensesUrl: "https://ansjfjshdhsdb.github.io/main/licenses.js",
     editApi: "https://xqcgezcoywcnrmigjdyi.supabase.co/functions/v1/serversideroles",
     supabaseKey: "sb_publishable_S9Mo4BXYYPHHeznPMknN7w_GwEm_fad",
     viewsDb: "https://globalviewcounter-default-rtdb.europe-west1.firebasedatabase.app",
